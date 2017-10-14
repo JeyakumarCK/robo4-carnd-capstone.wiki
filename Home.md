@@ -12,3 +12,9 @@ Terminal 3
 ```
 rosrun image_view image_saver image:=/image_raw
 ```
+
+## Make video from jpgs
+Using ffmpeg with images called processedleft0001.jpg, etc
+Run from within that folder
+
+```ffmpeg -r 40 -f image2 -s 1920x1080 -i processedleft%04d.jpg -vcodec libx264 -crf 25  -pix_fmt yuv420p processed.mp4```
