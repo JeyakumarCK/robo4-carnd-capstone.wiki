@@ -1,4 +1,4 @@
-#  robo4-carnd-capstone wiki!
+#  robo4-carnd-capstone wiki
 ## How to extract images from the rosbag (color)
 Terminal 1
 ```
