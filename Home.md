@@ -1,4 +1,11 @@
 #  robo4-carnd-capstone wiki
+## Record a rosbag
+While all nodes are running, open a new terminal 
+```
+rosbag record -a
+```
+will record all topics 
+
 ## How to extract images from the rosbag (color)
 Terminal 1
 ```
