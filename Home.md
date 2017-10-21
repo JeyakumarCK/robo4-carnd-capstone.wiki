@@ -26,7 +26,8 @@ Run from within that folder
 
 ```ffmpeg -r 40 -f image2 -s 1920x1080 -i processedleft%04d.jpg -vcodec libx264 -crf 25  -pix_fmt yuv420p processed.mp4```
 
-## Reduce resolution of existing video (-1 keeps aspect ratio; height or width must be even numbers though)
+## Reduce resolution of existing video 
+* the `-1` keeps aspect ratio; height or width must be even numbers though.
 ```
 ffmpeg -i inferred.mp4 -vf scale=602:-1 video_602.mp4 -hide_banner
 ```
